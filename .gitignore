@@ -19,7 +19,11 @@ lib64/
 parts/
 sdist/
 var/
-wheels/
+wheels/error: The following untracked working tree files would be overwritten by checkout:
+        .gitignore
+Please move or remove them before you switch branches.
+Aborting
+error: could not detach HEAD
 share/python-wheels/
 *.egg-info/
 .installed.cfg
@@ -155,6 +159,7 @@ activemq-data/
 .venv
 env/
 venv/
+venv_backup/
 ENV/
 env.bak/
 venv.bak/
